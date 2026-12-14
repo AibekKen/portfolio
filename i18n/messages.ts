@@ -330,6 +330,13 @@ export const messages = {
       legal: 'Sole proprietor Kenzhebayev · Almaty, Kazakhstan',
       privacy: 'Privacy policy',
       terms: 'Terms of use',
+      otherProjects: 'Other projects',
+      projects: {
+        space: 'Catalog of coworking spaces and meeting rooms in Almaty',
+        ai: 'A corporate AI assistant inside your own infrastructure',
+        jasyr: 'Free tool that hides personal data in documents before you send them to AI',
+        senim: 'Find specialists through people you trust',
+      },
     },
     legal: {
       back: 'Back to home',
@@ -662,6 +669,13 @@ export const messages = {
       legal: 'ИП Кенжебаев · г. Алматы, Казахстан',
       privacy: 'Политика приватности',
       terms: 'Условия использования',
+      otherProjects: 'Другие проекты',
+      projects: {
+        space: 'Каталог коворкингов и переговорных Алматы',
+        ai: 'Корпоративный ИИ-ассистент внутри вашей инфраструктуры',
+        jasyr: 'Бесплатно скрывает личные данные в документах перед отправкой в ИИ',
+        senim: 'Поиск специалистов через людей, которым вы доверяете',
+      },
     },
     legal: {
       back: 'На главную',
@@ -994,6 +1008,13 @@ export const messages = {
       legal: 'ЖК Кенжебаев · Алматы қ., Қазақстан',
       privacy: 'Құпиялылық саясаты',
       terms: 'Пайдалану шарттары',
+      otherProjects: 'Басқа жобалар',
+      projects: {
+        space: 'Алматыдағы коворкингтер мен келіссөз бөлмелерінің каталогы',
+        ai: 'Сіздің инфрақұрылымыңыздағы корпоративтік ЖИ-көмекші',
+        jasyr: 'ЖИ-ге жібермес бұрын құжаттардағы жеке деректерді тегін жасырады',
+        senim: 'Сенетін адамдарыңыз арқылы маман табу',
+      },
     },
     legal: {
       back: 'Басты бетке',
