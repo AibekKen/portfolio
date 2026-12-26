@@ -332,6 +332,7 @@ export const messages = {
       terms: 'Terms of use',
       otherProjects: 'Other projects',
       projects: {
+        edu: 'Free AI courses in Russian and one-to-one training with a mentor',
         space: 'Catalog of coworking spaces and meeting rooms in Almaty',
         ai: 'A corporate AI assistant inside your own infrastructure',
         jasyr: 'Free tool that hides personal data in documents before you send them to AI',
@@ -671,6 +672,7 @@ export const messages = {
       terms: 'Условия использования',
       otherProjects: 'Другие проекты',
       projects: {
+        edu: 'Бесплатные курсы по ИИ с нуля и обучение с ментором',
         space: 'Каталог коворкингов и переговорных Алматы',
         ai: 'Корпоративный ИИ-ассистент внутри вашей инфраструктуры',
         jasyr: 'Бесплатно скрывает личные данные в документах перед отправкой в ИИ',
@@ -1010,6 +1012,7 @@ export const messages = {
       terms: 'Пайдалану шарттары',
       otherProjects: 'Басқа жобалар',
       projects: {
+        edu: 'ЖИ бойынша орыс тіліндегі тегін курстар және тәлімгермен оқу',
         space: 'Алматыдағы коворкингтер мен келіссөз бөлмелерінің каталогы',
         ai: 'Сіздің инфрақұрылымыңыздағы корпоративтік ЖИ-көмекші',
         jasyr: 'ЖИ-ге жібермес бұрын құжаттардағы жеке деректерді тегін жасырады',
