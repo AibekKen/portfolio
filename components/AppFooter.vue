@@ -58,7 +58,7 @@
 
       <nav class="mt-12 border-t border-white/10 pt-8" :aria-label="t('footer.otherProjects')">
         <h3 class="text-xs font-bold uppercase tracking-[0.16em] text-slate-500">{{ t('footer.otherProjects') }}</h3>
-        <ul class="mt-4 grid gap-5 text-sm sm:grid-cols-2 lg:grid-cols-4">
+        <ul class="mt-4 grid gap-5 text-sm sm:grid-cols-2 lg:grid-cols-5">
           <li v-for="project in otherProjects" :key="project.key">
             <a :href="project.href" target="_blank" rel="noopener" class="font-semibold text-slate-300 transition-colors hover:text-white">{{ project.name }}</a>
             <p class="mt-1 leading-relaxed text-slate-500">{{ t(`footer.projects.${project.key}`) }}</p>
@@ -91,6 +91,7 @@ const localePath = useLocalePath()
 
 // Aibek's other projects, linked from every page footer.
 const otherProjects = [
+  { key: 'edu', href: 'https://edu.kenzcore.com/', name: 'ИИ Академия' },
   { key: 'space', href: 'https://space.kenzcore.com/', name: 'Kenzcore Space' },
   { key: 'ai', href: 'https://ai.kenzcore.com/', name: 'Kenzcore AI' },
   { key: 'jasyr', href: 'https://jasyr.app/', name: 'Jasyr' },
