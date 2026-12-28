@@ -29,11 +29,11 @@
           <div class="phone-content">
             <template v-for="(screen, index) in screens" :key="screen.src">
               <img
-                v-if="index === activeIndex || showAllScreens"
+                v-if="index === currentIndex || showAllScreens"
                 :src="screen.src"
-                :alt="index === activeIndex ? screen.alt : ''"
-                :aria-hidden="index !== activeIndex"
-                :class="['phone-image', index === activeIndex && 'is-active']"
+                :alt="index === currentIndex ? screen.alt : ''"
+                :aria-hidden="index !== currentIndex"
+                :class="['phone-image', index === currentIndex && 'is-active']"
                 :loading="eager ? 'eager' : 'lazy'"
                 decoding="async"
               />
@@ -48,7 +48,7 @@
 </template>
 
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 
 const props = withDefaults(defineProps<{
   screens: { src: string; alt: string }[]
@@ -56,15 +56,19 @@ const props = withDefaults(defineProps<{
   interval?: number
   startIndex?: number
   eager?: boolean
+  // Set to choose the screen from outside instead of by timer
+  active?: number
 }>(), {
   interval: 0,
   startIndex: 0,
   eager: false,
+  active: undefined,
 })
 
 const activeIndex = ref(props.startIndex % props.screens.length)
+const currentIndex = computed(() => props.active ?? activeIndex.value)
 // Other screens are mounted only after the page has loaded, so they don't compete with the first paint
-const showAllScreens = ref(false)
+const showAllScreens = ref(props.active !== undefined)
 let timer: ReturnType<typeof setInterval> | undefined
 let isUnmounted = false
 
